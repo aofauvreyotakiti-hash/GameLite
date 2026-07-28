@@ -1,0 +1,70 @@
+/* styles.css - Simple styling for Pong */
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#60a5fa;
+  --text:#e6eef8;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+/* html,body{height:100%} */
+body{
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  background:linear-gradient(180deg,var(--bg),#071027);
+  color:var(--text);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+}
+
+.container{
+  width:900px;
+  max-width:95%;
+  text-align:center;
+}
+
+h1{font-size:20px;margin-bottom:8px}
+#scoreboard{
+  font-size:32px;
+  margin-bottom:12px;
+  color:var(--accent);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+}
+#scoreboard .sep{color:#8aa8d8}
+canvas{
+  background:linear-gradient(180deg,#071129,#0b1830);
+  display:block;
+  margin:0 auto;
+  border:2px solid rgba(255,255,255,0.06);
+  box-shadow:0 6px 24px rgba(0,0,0,0.5);
+  max-width:100%;
+}
+
+.controls{
+  margin-top:12px;
+  font-size:14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+}
+
+button{
+  background:transparent;
+  border:1px solid rgba(255,255,255,0.08);
+  color:var(--text);
+  padding:6px 10px;
+  border-radius:6px;
+  cursor:pointer;
+}
+button:hover{background:rgba(255,255,255,0.02)}
+
+.hint{
+  margin-top:8px;
+  font-size:12px;
+  color:#9fb4d6;
+}
